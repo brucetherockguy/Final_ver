@@ -1,0 +1,15 @@
+{
+  "submission_id": "d1a7beb86fa24342b7d2d98b4539211c",
+  "status": "succeeded",
+  "alias": "jensen huang",
+  "dataset": "cv2026_train50_test20_v3",
+  "sha256": "c572b0ef3596d980bac2a6a6747962e414e91bbfca8c652f35efb392d718d840",
+  "queued_ahead": 0,
+  "created": 1796794282.3963852,
+  "finished": 1796794289.077226,
+  "metrics": {
+    "psnr": 26.88501148223877,
+    "ssim": 0.8851856827735901,
+    "lpips": 0.05593935865908861
+  }
+}
