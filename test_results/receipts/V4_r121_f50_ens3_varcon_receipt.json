@@ -1,0 +1,30 @@
+{
+  "version": "V4",
+  "name": "r121_f50_ens3_varcon",
+  "submission_id": "d4c0d534fa2e474bab85cd6cce44726a",
+  "submitted_at_cst": "2026-12-22 02:17 CST",
+  "alias": "jensen huang",
+  "dataset": "cv2026_train50_test20_v3",
+  "metrics_test20": {
+    "psnr": 28.2463,
+    "ssim": 0.89955,
+    "lpips": 0.04082
+  },
+  "metrics_foldA_dist8_counterpart": {
+    "recipe": "fuse_varcon(R35, ens3, w=0.16, s=0.05, strength=0.85)",
+    "psnr": 28.4673,
+    "ssim": 0.90713,
+    "lpips": 0.06382
+  },
+  "metrics_train42_backbone": {
+    "model": "VGGT-1B + DA3-GIANT-1.1 calibrated 2DGS (gs_s1a_foldA, 5000 steps)",
+    "psnr": 35.4284,
+    "ssim": 0.97423,
+    "lpips": 0.00895
+  },
+  "same_day_comparison": [
+    {"name": "r121_f50_ens3_varcon", "submission_id": "d4c0d534fa2e474bab85cd6cce44726a", "psnr": 28.2463, "ssim": 0.89955, "lpips": 0.04082, "selected": true},
+    {"name": "a1_w1_p1_uncdif", "submission_id": "42c60b7e561a4fb2a21776ba36174000", "psnr": 28.2388, "ssim": 0.89965, "lpips": 0.04039, "selected": false},
+    {"name": "w1_pure_uncdif", "submission_id": "c48c49176f98421b9f23ae7960468238", "psnr": 28.2321, "ssim": 0.89947, "lpips": 0.04033, "selected": false}
+  ]
+}

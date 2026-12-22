@@ -1,0 +1,103 @@
+{
+  "v4_code_audit": {
+    "py_count": 17,
+    "files": [
+      "color304.py",
+      "color305.py",
+      "core304.py",
+      "exposure306.py",
+      "extract_full50_dual_priors_4090.py",
+      "field306.py",
+      "fuse_r121_f50_ens3_varcon.py",
+      "geo304.py",
+      "local306.py",
+      "sensor298.py",
+      "train342.py",
+      "train342_vggt_deep_sharp.py",
+      "train342_vggt_dual.py",
+      "train_full50_ens3_4090.py",
+      "vol308.py",
+      "vol308_vggt_dual.py",
+      "warp312.py"
+    ],
+    "syntax_errors": [],
+    "unresolved_internal_imports": {},
+    "passed": true
+  },
+  "v4_varcon_unit_test": {
+    "identity_max_err": 1.4901161193847656e-08,
+    "test_gate_mean": 0.05966515839099884,
+    "hf_grad_var_linear": 0.105874203145504,
+    "hf_grad_var_varcon": 0.1060294583439827,
+    "hf_gain_ratio": 1.0014664119669012,
+    "passed": true
+  },
+  "test20_outputs_audit": {
+    "stages": {
+      "V1_test20": {
+        "count": 20,
+        "resolution": "768x432",
+        "mode": "RGB",
+        "corrupt": 0,
+        "bundle_sha256_prefix": "2b507cc58ea06f42"
+      },
+      "V2_test20": {
+        "count": 20,
+        "resolution": "768x432",
+        "mode": "RGB",
+        "corrupt": 0,
+        "bundle_sha256_prefix": "0be1dde3927aa477"
+      },
+      "V3_test20": {
+        "count": 20,
+        "resolution": "768x432",
+        "mode": "RGB",
+        "corrupt": 0,
+        "bundle_sha256_prefix": "22b950ea04ba16e4"
+      },
+      "V4_test20": {
+        "count": 20,
+        "resolution": "768x432",
+        "mode": "RGB",
+        "corrupt": 0,
+        "bundle_sha256_prefix": "ef439dcfc4706747"
+      }
+    },
+    "images_test20_matches_V4": true,
+    "stage_deltas_test20": {
+      "V1_vs_V2": {
+        "mean_psnr_between_stages": 31.673,
+        "mean_abs_diff_u8": 4.516
+      },
+      "V2_vs_V3": {
+        "mean_psnr_between_stages": 41.609,
+        "mean_abs_diff_u8": 1.461
+      },
+      "V3_vs_V4": {
+        "mean_psnr_between_stages": 52.32,
+        "mean_abs_diff_u8": 0.393
+      },
+      "V1_vs_V4": {
+        "mean_psnr_between_stages": 31.967,
+        "mean_abs_diff_u8": 4.283
+      }
+    },
+    "comparison_sheet": "test_results/compare_V1_V2_V3_V4_test20.jpg",
+    "passed": true
+  },
+  "json_and_receipts_audit": {
+    "valid_json_files": [
+      "metrics_ledger.json",
+      "test_results/receipts/V1_v40_foldA_dist8.json",
+      "test_results/receipts/V1_v40_manifest.json",
+      "test_results/receipts/V1_v40_official_receipt.json",
+      "test_results/receipts/V2_dec14_cal_board_final.json",
+      "test_results/receipts/V2_dec14_cal_foldA_result.json",
+      "test_results/receipts/V3_r121_manifest.json",
+      "test_results/receipts/V3_r35_foldA_grade.json",
+      "test_results/receipts/V4_r121_f50_ens3_varcon_receipt.json"
+    ],
+    "passed": true
+  },
+  "all_passed": true
+}

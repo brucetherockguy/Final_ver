@@ -1,0 +1,127 @@
+{
+  "final_version_id": "V4",
+  "final_version_code_name": "r121_f50_ens3_varcon",
+  "submission_id": "d4c0d534fa2e474bab85cd6cce44726a",
+  "stages": [
+    {
+      "version": "V1",
+      "milestone": "V4.0",
+      "title": "Deep SfM + 5-Model Ensemble + E6 Exposure + 3-Nbr IBR",
+      "test20_dir": "test_results/V1_test20",
+      "train": {
+        "views": 50,
+        "psnr": 31.8619,
+        "ssim": 0.97903,
+        "lpips": 0.01490,
+        "worst_view": {"image": "000021.png", "psnr": 25.6623}
+      },
+      "fold_a_dist8": {
+        "views": 8,
+        "psnr": 25.8202,
+        "ssim": 0.85942,
+        "lpips": 0.09847
+      },
+      "live_test20": {
+        "views": 20,
+        "psnr": 26.8850,
+        "ssim": 0.88519,
+        "lpips": 0.05594,
+        "submission_id": "d1a7beb86fa24342b7d2d98b4539211c"
+      }
+    },
+    {
+      "version": "V2",
+      "milestone": "dec14_cal",
+      "title": "1.8x Radial Lens Calibration + SE(3) Pose + Per-Camera Exposure + Gated Difix",
+      "test20_dir": "test_results/V2_test20",
+      "train": {
+        "views": 50,
+        "psnr": 36.4258,
+        "ssim": 0.98206,
+        "lpips": 0.00818,
+        "worst_view": {"image": "000025.png", "psnr": 33.0433},
+        "train42_subset": {"views": 42, "psnr": 36.4631, "ssim": 0.98247, "lpips": 0.00817},
+        "raw_before_sensor_cal": {"views": 50, "psnr": 33.6814, "ssim": 0.97310, "lpips": 0.01164}
+      },
+      "fold_a_dist8": {
+        "views": 8,
+        "psnr": 28.1569,
+        "ssim": 0.90221,
+        "lpips": 0.06745
+      },
+      "live_test20": {
+        "views": 20,
+        "psnr": 27.9701,
+        "ssim": 0.89563,
+        "lpips": 0.04524
+      }
+    },
+    {
+      "version": "V3",
+      "milestone": "R121 (includes R35 + R42)",
+      "title": "Consensus Subpixel IBR + Dual-Student Distillation + Local Geometric & Material Alignment",
+      "test20_dir": "test_results/V3_test20",
+      "train": {
+        "views": 42,
+        "model": "dec17_gpu39/cal_A.pt calibrated radiance field",
+        "psnr": 37.6352,
+        "ssim": 0.98521,
+        "lpips": 0.00606,
+        "worst_view": {"image": "000021.png", "psnr": 33.2202}
+      },
+      "fold_a_dist8": {
+        "views": 8,
+        "psnr": 28.8573,
+        "r35_base": {"psnr": 28.4513, "ssim": 0.90670, "lpips": 0.06297},
+        "three_fold_21views": {"psnr": 27.53271, "ssim": 0.89828, "lpips": 0.06803}
+      },
+      "live_test20": {
+        "views": 20,
+        "psnr": 28.2088,
+        "ssim": 0.89878,
+        "lpips": 0.04033
+      }
+    },
+    {
+      "version": "V4",
+      "milestone": "r121_f50_ens3_varcon",
+      "title": "V3 Anchor + Full-50 VGGT-1B & DA3-GIANT-1.1 ens3 + Variance-Conserving Error-Gated Fusion",
+      "code_dir": "code/V4_vggt_da3_ens3_varcon",
+      "train": {
+        "views": 42,
+        "model": "VGGT-1B + DA3-GIANT-1.1 calibrated 2DGS (gs_s1a_foldA, 5000 steps sweet spot)",
+        "psnr": 35.4284,
+        "ssim": 0.97423,
+        "lpips": 0.00895,
+        "worst_view": {"image": "000021.png", "psnr": 32.21}
+      },
+      "fold_a_dist8": {
+        "views": 8,
+        "note": "Clean ablation on frozen R35 anchor: fuse_vc(r35, ens3, w=0.16, s=0.05, strength=0.85)",
+        "psnr": 28.4673,
+        "ssim": 0.90713,
+        "lpips": 0.06382,
+        "delta_vs_r35": {"psnr": 0.016, "ssim": 0.00043, "lpips": 0.00085},
+        "per_view": [
+          {"image": "000020.png", "psnr": 30.9075, "ssim": 0.95101, "lpips": 0.02488},
+          {"image": "000030.png", "psnr": 22.4639, "ssim": 0.79116, "lpips": 0.14549},
+          {"image": "000035.png", "psnr": 27.6190, "ssim": 0.91871, "lpips": 0.04282},
+          {"image": "000036.png", "psnr": 30.4107, "ssim": 0.93888, "lpips": 0.04258},
+          {"image": "000037.png", "psnr": 31.8686, "ssim": 0.96134, "lpips": 0.02847},
+          {"image": "000038.png", "psnr": 27.2419, "ssim": 0.88465, "lpips": 0.07426},
+          {"image": "000046.png", "psnr": 28.0158, "ssim": 0.87692, "lpips": 0.08435},
+          {"image": "000047.png", "psnr": 29.2109, "ssim": 0.93438, "lpips": 0.06774}
+        ]
+      },
+      "live_test20": {
+        "views": 20,
+        "psnr": 28.2463,
+        "ssim": 0.89955,
+        "lpips": 0.04082,
+        "submission_id": "d4c0d534fa2e474bab85cd6cce44726a",
+        "delta_vs_v3": {"psnr": 0.0375, "ssim": 0.00077, "lpips": 0.00049},
+        "delta_vs_v1": {"psnr": 1.3613, "ssim": 0.01436, "lpips": -0.01512}
+      }
+    }
+  ]
+}
