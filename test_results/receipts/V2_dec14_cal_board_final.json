@@ -1,0 +1,313 @@
+{
+ "rows": [
+  {
+   "alias": "MUJI",
+   "rank": 1,
+   "psnr": 28.091433620452882,
+   "ssim": 0.8986269682645798,
+   "lpips": 0.04431764069013298,
+   "psnr_rank": 1.0,
+   "ssim_rank": 1.0,
+   "lpips_rank": 1.0,
+   "weighted_rank": 1.0
+  },
+  {
+   "alias": "jensen huang",
+   "rank": 2,
+   "psnr": 27.97007818222046,
+   "ssim": 0.8956265777349472,
+   "lpips": 0.04523898186162114,
+   "psnr_rank": 4.0,
+   "ssim_rank": 3.0,
+   "lpips_rank": 3.0,
+   "weighted_rank": 3.3333333333333335
+  },
+  {
+   "alias": "Team002Baseline",
+   "rank": 3,
+   "psnr": 28.068610763549806,
+   "ssim": 0.8900629699230194,
+   "lpips": 0.044645173475146294,
+   "psnr_rank": 2.0,
+   "ssim_rank": 8.0,
+   "lpips_rank": 2.0,
+   "weighted_rank": 4.0
+  },
+  {
+   "alias": "Forever Young",
+   "rank": 4,
+   "psnr": 27.70188150405884,
+   "ssim": 0.8939898014068604,
+   "lpips": 0.0489037761464715,
+   "psnr_rank": 5.0,
+   "ssim_rank": 5.0,
+   "lpips_rank": 7.0,
+   "weighted_rank": 5.666666666666667
+  },
+  {
+   "alias": "Parallax",
+   "rank": 4,
+   "psnr": 27.666170120239258,
+   "ssim": 0.8936287760734558,
+   "lpips": 0.04571153381839395,
+   "psnr_rank": 6.0,
+   "ssim_rank": 6.0,
+   "lpips_rank": 5.0,
+   "weighted_rank": 5.666666666666667
+  },
+  {
+   "alias": "Thanos",
+   "rank": 6,
+   "psnr": 28.019419765472414,
+   "ssim": 0.8984993368387222,
+   "lpips": 0.06353087425231933,
+   "psnr_rank": 3.0,
+   "ssim_rank": 2.0,
+   "lpips_rank": 17.0,
+   "weighted_rank": 7.333333333333333
+  },
+  {
+   "alias": "kskbl",
+   "rank": 7,
+   "psnr": 27.369156932830812,
+   "ssim": 0.8820834577083587,
+   "lpips": 0.045512277819216254,
+   "psnr_rank": 8.0,
+   "ssim_rank": 14.0,
+   "lpips_rank": 4.0,
+   "weighted_rank": 8.666666666666666
+  },
+  {
+   "alias": "Loss & Found",
+   "rank": 8,
+   "psnr": 27.23507442474365,
+   "ssim": 0.8895063698291779,
+   "lpips": 0.051753366366028786,
+   "psnr_rank": 12.0,
+   "ssim_rank": 9.0,
+   "lpips_rank": 8.0,
+   "weighted_rank": 9.666666666666666
+  },
+  {
+   "alias": "KujoJotaro",
+   "rank": 9,
+   "psnr": 27.289928436279297,
+   "ssim": 0.882228147983551,
+   "lpips": 0.051791247259825465,
+   "psnr_rank": 9.0,
+   "ssim_rank": 13.0,
+   "lpips_rank": 9.0,
+   "weighted_rank": 10.333333333333334
+  },
+  {
+   "alias": "lei",
+   "rank": 10,
+   "psnr": 27.19767827987671,
+   "ssim": 0.8948109179735184,
+   "lpips": 0.06020989352837205,
+   "psnr_rank": 13.0,
+   "ssim_rank": 4.0,
+   "lpips_rank": 15.0,
+   "weighted_rank": 10.666666666666666
+  },
+  {
+   "alias": "UnrealEstate",
+   "rank": 11,
+   "psnr": 27.444615840911865,
+   "ssim": 0.8887432903051377,
+   "lpips": 0.060350952483713624,
+   "psnr_rank": 7.0,
+   "ssim_rank": 10.0,
+   "lpips_rank": 16.0,
+   "weighted_rank": 11.0
+  },
+  {
+   "alias": "Team16",
+   "rank": 12,
+   "psnr": 27.26052827835083,
+   "ssim": 0.8835382759571075,
+   "lpips": 0.05591398756951094,
+   "psnr_rank": 11.0,
+   "ssim_rank": 12.0,
+   "lpips_rank": 12.0,
+   "weighted_rank": 11.666666666666666
+  },
+  {
+   "alias": "Confused Vision",
+   "rank": 13,
+   "psnr": 27.28477611541748,
+   "ssim": 0.8920182675123215,
+   "lpips": 0.06889660367742181,
+   "psnr_rank": 10.0,
+   "ssim_rank": 7.0,
+   "lpips_rank": 19.0,
+   "weighted_rank": 12.0
+  },
+  {
+   "alias": "XLG",
+   "rank": 14,
+   "psnr": 27.19338035583496,
+   "ssim": 0.886910793185234,
+   "lpips": 0.05629497552290559,
+   "psnr_rank": 14.0,
+   "ssim_rank": 11.0,
+   "lpips_rank": 13.0,
+   "weighted_rank": 12.666666666666666
+  },
+  {
+   "alias": "The Longest River",
+   "rank": 15,
+   "psnr": 27.01660041809082,
+   "ssim": 0.8681201219558716,
+   "lpips": 0.048134511522948745,
+   "psnr_rank": 16.0,
+   "ssim_rank": 19.0,
+   "lpips_rank": 6.0,
+   "weighted_rank": 13.666666666666666
+  },
+  {
+   "alias": "116",
+   "rank": 16,
+   "psnr": 26.95539779663086,
+   "ssim": 0.877096739411354,
+   "lpips": 0.0539923413656652,
+   "psnr_rank": 17.0,
+   "ssim_rank": 16.0,
+   "lpips_rank": 10.0,
+   "weighted_rank": 14.333333333333334
+  },
+  {
+   "alias": "Mountainous",
+   "rank": 17,
+   "psnr": 27.13382511138916,
+   "ssim": 0.8791061669588089,
+   "lpips": 0.05819631908088922,
+   "psnr_rank": 15.0,
+   "ssim_rank": 15.0,
+   "lpips_rank": 14.0,
+   "weighted_rank": 14.666666666666666
+  },
+  {
+   "alias": "\u8ba9\u8ba9\u6211\u4eec\u961f",
+   "rank": 18,
+   "psnr": 26.25020561218262,
+   "ssim": 0.8676179617643356,
+   "lpips": 0.0540687944740057,
+   "psnr_rank": 21.0,
+   "ssim_rank": 20.0,
+   "lpips_rank": 11.0,
+   "weighted_rank": 17.333333333333332
+  },
+  {
+   "alias": "NP?P!",
+   "rank": 19,
+   "psnr": 26.884122848510742,
+   "ssim": 0.8767262727022171,
+   "lpips": 0.0663771765306592,
+   "psnr_rank": 18.0,
+   "ssim_rank": 17.0,
+   "lpips_rank": 18.0,
+   "weighted_rank": 17.666666666666668
+  },
+  {
+   "alias": "Deepsleep",
+   "rank": 20,
+   "psnr": 26.510843753814697,
+   "ssim": 0.8686374813318253,
+   "lpips": 0.07847379166632891,
+   "psnr_rank": 19.0,
+   "ssim_rank": 18.0,
+   "lpips_rank": 21.0,
+   "weighted_rank": 19.333333333333332
+  },
+  {
+   "alias": "CV32",
+   "rank": 21,
+   "psnr": 26.339373683929445,
+   "ssim": 0.8649399042129516,
+   "lpips": 0.07416557176038623,
+   "psnr_rank": 20.0,
+   "ssim_rank": 21.0,
+   "lpips_rank": 20.0,
+   "weighted_rank": 20.333333333333332
+  },
+  {
+   "alias": "anAlias",
+   "rank": 22,
+   "psnr": 25.82867193222046,
+   "ssim": 0.8402923852205276,
+   "lpips": 0.08970395661890507,
+   "psnr_rank": 22.0,
+   "ssim_rank": 24.0,
+   "lpips_rank": 22.0,
+   "weighted_rank": 22.666666666666668
+  },
+  {
+   "alias": "super_mega",
+   "rank": 23,
+   "psnr": 25.704306983947752,
+   "ssim": 0.8480602741241455,
+   "lpips": 0.09632539171725511,
+   "psnr_rank": 24.0,
+   "ssim_rank": 22.0,
+   "lpips_rank": 23.0,
+   "weighted_rank": 23.0
+  },
+  {
+   "alias": "CaptainAveiro",
+   "rank": 24,
+   "psnr": 25.721603393554688,
+   "ssim": 0.8416512250900269,
+   "lpips": 0.13128256388008594,
+   "psnr_rank": 23.0,
+   "ssim_rank": 23.0,
+   "lpips_rank": 27.0,
+   "weighted_rank": 24.333333333333332
+  },
+  {
+   "alias": "GGBond",
+   "rank": 25,
+   "psnr": 25.567811584472658,
+   "ssim": 0.8268891513347626,
+   "lpips": 0.09999314621090889,
+   "psnr_rank": 25.0,
+   "ssim_rank": 26.0,
+   "lpips_rank": 24.0,
+   "weighted_rank": 25.0
+  },
+  {
+   "alias": "OverfitNeko",
+   "rank": 26,
+   "psnr": 25.12031259536743,
+   "ssim": 0.8294526636600494,
+   "lpips": 0.10270322430878878,
+   "psnr_rank": 26.0,
+   "ssim_rank": 25.0,
+   "lpips_rank": 26.0,
+   "weighted_rank": 25.666666666666668
+  },
+  {
+   "alias": "Team01",
+   "rank": 27,
+   "psnr": 23.32785806655884,
+   "ssim": 0.7708353340625763,
+   "lpips": 0.10183029491454362,
+   "psnr_rank": 27.0,
+   "ssim_rank": 28.0,
+   "lpips_rank": 25.0,
+   "weighted_rank": 26.666666666666668
+  },
+  {
+   "alias": "alice huang",
+   "rank": 28,
+   "psnr": 23.283167934417726,
+   "ssim": 0.7749711573123932,
+   "lpips": 0.14242101591080428,
+   "psnr_rank": 28.0,
+   "ssim_rank": 27.0,
+   "lpips_rank": 28.0,
+   "weighted_rank": 27.666666666666668
+  }
+ ],
+ "retrieved": "2026-12-14T01:30:00.570799+08:00"
+}
