@@ -1,0 +1,9 @@
+2026-12-19T09:43:21+08:00
+本次 alias：jensen huang。首次接收后永久绑定；后续每次必须提供相同别名。
+{
+  "submission_id": "a4fc7632ad3841c19a1d4297bcb95ae1",
+  "alias": "jensen huang",
+  "status": "queued",
+  "sha256": "6c5f8466e29601ae0698b0127c0a48581a9d0b4495d308ba324c33b7c413e17b",
+  "dataset": "cv2026_train50_test20_v3"
+}
